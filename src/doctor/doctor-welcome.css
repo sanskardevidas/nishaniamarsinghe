@@ -5,6 +5,7 @@
     --color-white: #fff;
     --spacing: 0.25rem;
     --container-sm: 24rem;
+    --container-md: 28rem;
     --container-lg: 32rem;
     --container-2xl: 42rem;
     --container-3xl: 48rem;
@@ -40,6 +41,7 @@
     --tracking-wider: 0.05em;
     --tracking-widest: 0.1em;
     --leading-tight: 1.25;
+    --leading-snug: 1.375;
     --leading-normal: 1.5;
     --leading-relaxed: 1.625;
     --radius-sm: 0.25rem;
@@ -59,9 +61,6 @@
     --color-brand-dark: #242c40;
     --color-brand-soft: #5d6578;
     --color-brand-border: #d4d6da;
-    --animate-float: float 4s ease-in-out infinite;
-    --animate-float-slow: float 6s ease-in-out infinite;
-    --animate-float-delayed: float 5s ease-in-out 1.5s infinite;
     --animate-fade-in: fadeIn 0.6s ease forwards;
   }
 .dw .pointer-events-auto {
@@ -103,29 +102,14 @@
 .dw .top-8 {
     top: calc(var(--spacing) * 8);
   }
-.dw .top-\[7\%\] {
-    top: 7%;
-  }
-.dw .top-\[40\%\] {
-    top: 40%;
-  }
-.dw .top-\[40px\] {
-    top: 40px;
-  }
-.dw .top-\[72px\] {
-    top: 72px;
-  }
-.dw .-right-1 {
-    right: calc(var(--spacing) * -1);
-  }
-.dw .-right-4 {
-    right: calc(var(--spacing) * -4);
-  }
-.dw .-right-6 {
-    right: calc(var(--spacing) * -6);
+.dw .top-\[88px\] {
+    top: 88px;
   }
 .dw .right-0 {
     right: 0px;
+  }
+.dw .right-2 {
+    right: calc(var(--spacing) * 2);
   }
 .dw .right-4 {
     right: calc(var(--spacing) * 4);
@@ -138,12 +122,6 @@
   }
 .dw .bottom-0 {
     bottom: 0px;
-  }
-.dw .bottom-\[6\%\] {
-    bottom: 6%;
-  }
-.dw .-left-1 {
-    left: calc(var(--spacing) * -1);
   }
 .dw .-left-6 {
     left: calc(var(--spacing) * -6);
@@ -184,8 +162,8 @@
 .dw .mx-auto {
     margin-inline: auto;
   }
-.dw .-mt-8 {
-    margin-top: calc(var(--spacing) * -8);
+.dw .-mt-4 {
+    margin-top: calc(var(--spacing) * -4);
   }
 .dw .mt-0\.5 {
     margin-top: calc(var(--spacing) * 0.5);
@@ -253,6 +231,9 @@
 .dw .mb-16 {
     margin-bottom: calc(var(--spacing) * 16);
   }
+.dw .ml-auto {
+    margin-left: auto;
+  }
 .dw .block {
     display: block;
   }
@@ -273,9 +254,6 @@
   }
 .dw .h-1\.5 {
     height: calc(var(--spacing) * 1.5);
-  }
-.dw .h-8 {
-    height: calc(var(--spacing) * 8);
   }
 .dw .h-10 {
     height: calc(var(--spacing) * 10);
@@ -301,8 +279,8 @@
 .dw .h-64 {
     height: calc(var(--spacing) * 64);
   }
-.dw .h-\[72px\] {
-    height: 72px;
+.dw .h-\[84px\] {
+    height: 84px;
   }
 .dw .h-\[340px\] {
     height: 340px;
@@ -316,6 +294,9 @@
 .dw .h-\[680px\] {
     height: 680px;
   }
+.dw .h-auto {
+    height: auto;
+  }
 .dw .h-full {
     height: 100%;
   }
@@ -324,6 +305,9 @@
   }
 .dw .max-h-\[calc\(90vh-92px\)\] {
     max-height: calc(90vh - 92px);
+  }
+.dw .max-h-\[calc\(100vh-140px\)\] {
+    max-height: calc(100vh - 140px);
   }
 .dw .min-h-screen {
     min-height: 100vh;
@@ -336,9 +320,6 @@
   }
 .dw .w-1\.5 {
     width: calc(var(--spacing) * 1.5);
-  }
-.dw .w-8 {
-    width: calc(var(--spacing) * 8);
   }
 .dw .w-10 {
     width: calc(var(--spacing) * 10);
@@ -354,6 +335,12 @@
   }
 .dw .w-48 {
     width: calc(var(--spacing) * 48);
+  }
+.dw .w-\[124px\] {
+    width: 124px;
+  }
+.dw .w-\[128px\] {
+    width: 128px;
   }
 .dw .w-full {
     width: 100%;
@@ -388,17 +375,14 @@
 .dw .max-w-lg {
     max-width: var(--container-lg);
   }
+.dw .max-w-md {
+    max-width: var(--container-md);
+  }
 .dw .max-w-sm {
     max-width: var(--container-sm);
   }
-.dw .min-w-0 {
-    min-width: 0px;
-  }
 .dw .flex-1 {
     flex: 1;
-  }
-.dw .flex-shrink {
-    flex-shrink: 1;
   }
 .dw .flex-shrink-0 {
     flex-shrink: 0;
@@ -445,15 +429,6 @@
   }
 .dw .animate-fade-in {
     animation: var(--animate-fade-in);
-  }
-.dw .animate-float {
-    animation: var(--animate-float);
-  }
-.dw .animate-float-delayed {
-    animation: var(--animate-float-delayed);
-  }
-.dw .animate-float-slow {
-    animation: var(--animate-float-slow);
   }
 .dw .animate-pulse {
     animation: var(--animate-pulse);
@@ -503,9 +478,6 @@
 .dw .gap-6 {
     gap: calc(var(--spacing) * 6);
   }
-.dw .gap-7 {
-    gap: calc(var(--spacing) * 7);
-  }
 .dw .gap-10 {
     gap: calc(var(--spacing) * 10);
   }
@@ -552,11 +524,6 @@
   }
 .dw .self-start {
     align-self: flex-start;
-  }
-.dw .truncate {
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
   }
 .dw .overflow-hidden {
     overflow: hidden;
@@ -688,9 +655,6 @@
   }
 .dw .bg-brand-section {
     background-color: var(--color-brand-section);
-  }
-.dw .bg-transparent {
-    background-color: transparent;
   }
 .dw .bg-white {
     background-color: var(--color-white);
@@ -833,11 +797,11 @@
 .dw .pt-8 {
     padding-top: calc(var(--spacing) * 8);
   }
-.dw .pt-32 {
-    padding-top: calc(var(--spacing) * 32);
+.dw .pt-10 {
+    padding-top: calc(var(--spacing) * 10);
   }
-.dw .pr-2 {
-    padding-right: calc(var(--spacing) * 2);
+.dw .pt-28 {
+    padding-top: calc(var(--spacing) * 28);
   }
 .dw .pr-4 {
     padding-right: calc(var(--spacing) * 4);
@@ -847,6 +811,9 @@
   }
 .dw .pb-14 {
     padding-bottom: calc(var(--spacing) * 14);
+  }
+.dw .pb-24 {
+    padding-bottom: calc(var(--spacing) * 24);
   }
 .dw .pl-11 {
     padding-left: calc(var(--spacing) * 11);
@@ -889,20 +856,20 @@
     font-size: var(--text-xs);
     line-height: var(--tw-leading, var(--text-xs--line-height));
   }
-.dw .text-\[10px\] {
-    font-size: 10px;
-  }
 .dw .text-\[11px\] {
     font-size: 11px;
   }
 .dw .text-\[15px\] {
     font-size: 15px;
   }
+.dw .text-\[24px\] {
+    font-size: 24px;
+  }
 .dw .text-\[34px\] {
     font-size: 34px;
   }
-.dw .text-\[40px\] {
-    font-size: 40px;
+.dw .text-\[44px\] {
+    font-size: 44px;
   }
 .dw .leading-7 {
     --tw-leading: calc(var(--spacing) * 7);
@@ -927,6 +894,10 @@
 .dw .leading-relaxed {
     --tw-leading: var(--leading-relaxed);
     line-height: var(--leading-relaxed);
+  }
+.dw .leading-snug {
+    --tw-leading: var(--leading-snug);
+    line-height: var(--leading-snug);
   }
 .dw .leading-tight {
     --tw-leading: var(--leading-tight);
@@ -1142,29 +1113,11 @@
     border-color: var(--color-brand-primary);
   }
 @media (width >= 40rem) {
-    .dw .sm\:-right-8 {
-      right: calc(var(--spacing) * -8);
-    }
-    .dw .sm\:-left-6 {
-      left: calc(var(--spacing) * -6);
-    }
-    .dw .sm\:-left-8 {
-      left: calc(var(--spacing) * -8);
-    }
     .dw .sm\:mt-14 {
       margin-top: calc(var(--spacing) * 14);
     }
-    .dw .sm\:mb-6 {
-      margin-bottom: calc(var(--spacing) * 6);
-    }
-    .dw .sm\:mb-8 {
-      margin-bottom: calc(var(--spacing) * 8);
-    }
     .dw .sm\:mb-10 {
       margin-bottom: calc(var(--spacing) * 10);
-    }
-    .dw .sm\:h-10 {
-      height: calc(var(--spacing) * 10);
     }
     .dw .sm\:h-80 {
       height: calc(var(--spacing) * 80);
@@ -1175,8 +1128,8 @@
     .dw .sm\:h-\[490px\] {
       height: 490px;
     }
-    .dw .sm\:w-10 {
-      width: calc(var(--spacing) * 10);
+    .dw .sm\:w-\[136px\] {
+      width: 136px;
     }
     .dw .sm\:max-w-\[480px\] {
       max-width: 480px;
@@ -1190,9 +1143,6 @@
     .dw .sm\:flex-row {
       flex-direction: row;
     }
-    .dw .sm\:gap-3 {
-      gap: calc(var(--spacing) * 3);
-    }
     .dw .sm\:gap-4 {
       gap: calc(var(--spacing) * 4);
     }
@@ -1205,17 +1155,11 @@
     .dw .sm\:p-12 {
       padding: calc(var(--spacing) * 12);
     }
-    .dw .sm\:px-4 {
-      padding-inline: calc(var(--spacing) * 4);
-    }
     .dw .sm\:px-6 {
       padding-inline: calc(var(--spacing) * 6);
     }
     .dw .sm\:px-8 {
       padding-inline: calc(var(--spacing) * 8);
-    }
-    .dw .sm\:py-3 {
-      padding-block: calc(var(--spacing) * 3);
     }
     .dw .sm\:py-3\.5 {
       padding-block: calc(var(--spacing) * 3.5);
@@ -1223,8 +1167,8 @@
     .dw .sm\:py-8 {
       padding-block: calc(var(--spacing) * 8);
     }
-    .dw .sm\:pt-32 {
-      padding-top: calc(var(--spacing) * 32);
+    .dw .sm\:pt-12 {
+      padding-top: calc(var(--spacing) * 12);
     }
     .dw .sm\:pb-16 {
       padding-bottom: calc(var(--spacing) * 16);
@@ -1256,37 +1200,26 @@
       font-size: var(--text-lg);
       line-height: var(--tw-leading, var(--text-lg--line-height));
     }
-    .dw .sm\:text-sm {
-      font-size: var(--text-sm);
-      line-height: var(--tw-leading, var(--text-sm--line-height));
-    }
     .dw .sm\:text-xl {
       font-size: var(--text-xl);
       line-height: var(--tw-leading, var(--text-xl--line-height));
     }
-    .dw .sm\:text-xs {
-      font-size: var(--text-xs);
-      line-height: var(--tw-leading, var(--text-xs--line-height));
+    .dw .sm\:text-\[30px\] {
+      font-size: 30px;
     }
-    .dw .sm\:text-\[56px\] {
-      font-size: 56px;
+    .dw .sm\:text-\[60px\] {
+      font-size: 60px;
     }
   }
 @media (width >= 48rem) {
     .dw .md\:top-\[40px\] {
       top: 40px;
     }
+    .dw .md\:top-\[128px\] {
+      top: 128px;
+    }
     .dw .md\:block {
       display: block;
-    }
-    .dw .md\:flex {
-      display: flex;
-    }
-    .dw .md\:hidden {
-      display: none;
-    }
-    .dw .md\:h-\[78px\] {
-      height: 78px;
     }
     .dw .md\:grid-cols-2 {
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1294,8 +1227,17 @@
     .dw .md\:grid-cols-4 {
       grid-template-columns: repeat(4, minmax(0, 1fr));
     }
+    .dw .md\:pt-44 {
+      padding-top: calc(var(--spacing) * 44);
+    }
   }
 @media (width >= 64rem) {
+    .dw .lg\:-right-4 {
+      right: calc(var(--spacing) * -4);
+    }
+    .dw .lg\:-right-6 {
+      right: calc(var(--spacing) * -6);
+    }
     .dw .lg\:order-1 {
       order: 1;
     }
@@ -1314,8 +1256,20 @@
     .dw .lg\:mt-0 {
       margin-top: 0px;
     }
+    .dw .lg\:flex {
+      display: flex;
+    }
+    .dw .lg\:hidden {
+      display: none;
+    }
+    .dw .lg\:h-\[96px\] {
+      height: 96px;
+    }
     .dw .lg\:h-\[540px\] {
       height: 540px;
+    }
+    .dw .lg\:w-\[150px\] {
+      width: 150px;
     }
     .dw .lg\:max-w-\[540px\] {
       max-width: 540px;
@@ -1328,9 +1282,6 @@
     }
     .dw .lg\:grid-cols-5 {
       grid-template-columns: repeat(5, minmax(0, 1fr));
-    }
-    .dw .lg\:gap-8 {
-      gap: calc(var(--spacing) * 8);
     }
     .dw .lg\:gap-16 {
       gap: calc(var(--spacing) * 16);
@@ -1347,8 +1298,11 @@
     }
   }
 @media (width >= 80rem) {
-    .dw .xl\:text-\[68px\] {
-      font-size: 68px;
+    .dw .xl\:gap-8 {
+      gap: calc(var(--spacing) * 8);
+    }
+    .dw .xl\:text-\[72px\] {
+      font-size: 72px;
     }
   }
 @keyframes pulse {
@@ -1364,14 +1318,6 @@
   50% {
     transform: none;
     animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
-  }
-}
-@keyframes float {
-  0%, 100% {
-    transform: translateY(0px);
-  }
-  50% {
-    transform: translateY(-12px);
   }
 }
 @keyframes fadeIn {
@@ -1458,7 +1404,7 @@
 .dw a{color:inherit;text-decoration:none}
 .dw nav{position:static;padding:0;background:transparent;display:flex}
 .dw nav.hidden{display:none}
-@media (min-width:768px){.dw nav.md\:flex{display:flex}}
+@media (min-width:64rem){.dw nav.lg\:flex{display:flex}}
 .dw svg{display:inline-block;vertical-align:middle}
 .dw *:focus-visible{outline:3px solid #3a8d8c;outline-offset:2px}
 html[data-font-size="sm"]{font-size:87.5%}
@@ -1771,12 +1717,18 @@ html[data-font-size="xl"]{font-size:125%}
 /* Hero */
 .dw .hero-btn svg{transition:transform 180ms ease}
 .dw .hero-btn:hover svg{transform:translateX(4px)}
-.dw .hero-stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;border-top:1px solid rgba(36,44,64,.2)}
-.dw .hero-stat{padding:0 24px}
-.dw .hero-stat:first-child{padding-left:0}
-.dw .hero-stat+.hero-stat{border-left:1px solid rgba(36,44,64,.25)}
-.dw .hero-badge .shadow-card{box-shadow:0 6px 20px rgba(36,44,64,.12)}
 .dw .hero-discover{color:#242c40;letter-spacing:0}
 .dw .hero-discover:hover{color:#3a8d8c}
-@media (max-width:479px){.dw .hero-stat{padding:0 12px}}
 @media (prefers-reduced-motion:reduce){.dw .hero-btn svg{transition:none}.dw .hero-btn:hover svg{transform:none}.dw .hero-animate{transition:none}.dw .animate-float,.dw .animate-float-slow,.dw .animate-float-delayed,.dw .animate-bounce{animation:none}}
+
+/* Introduction credentials (moved out of the hero) */
+.dw .intro-creds{display:flex;flex-direction:column;align-items:flex-start;gap:16px;margin-bottom:28px}
+.dw .intro-stats{display:flex;border-top:1px solid rgba(36,44,64,.2);padding-top:16px;align-self:stretch}
+.dw .intro-stats>div{padding:0 24px}
+.dw .intro-stats>div:first-child{padding-left:0}
+.dw .intro-stats>div+div{border-left:1px solid rgba(36,44,64,.25)}
+.dw .intro-num{font-family:'Ivy Mode',Georgia,serif;font-size:1.875rem;line-height:1.2}
+.dw .intro-grid>*{min-width:0}
+
+/* Intro sits closer to the trust bar, so anchor jumps need extra room under the fixed header */
+.dw #about{scroll-margin-top:64px}

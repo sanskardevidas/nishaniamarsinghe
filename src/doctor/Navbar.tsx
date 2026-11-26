@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
-import { Eye, Menu, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
+import logo from '../assets/images/amera-logo.svg';
 
 const navLinks = [
   { label: 'Home', href: '#home' },
@@ -47,32 +48,22 @@ export default function Navbar() {
         className={`fixed left-0 right-0 z-50 transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
           scrolled
             ? 'top-0 bg-white shadow-md border-b border-brand-border'
-            : 'top-[40px] md:top-[40px] bg-white'
+            : 'top-0 md:top-[40px] bg-white'
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="h-[72px] md:h-[78px] flex items-center justify-between gap-4">
+          <div className="h-[84px] lg:h-[96px] flex items-center justify-between gap-4">
             {/* Logo */}
             <button
               onClick={() => handleNav('#home')}
-              className="flex items-center gap-3 min-w-0 flex-shrink pr-2"
+              className="flex items-center flex-shrink-0 py-2 pr-4"
+              aria-label="Amera Eyecare: back to top"
             >
-              <div className="w-11 h-11 rounded-2xl bg-brand-primary flex items-center justify-center shadow-button flex-shrink-0">
-                <Eye size={20} className="text-white" />
-              </div>
-
-              <div className="min-w-0 text-left">
-                <div className="font-bold text-brand-dark text-[15px] sm:text-base leading-tight truncate">
-                  Dr. Nishani Amerasinghe
-                </div>
-                <div className="text-[11px] sm:text-xs text-brand-soft leading-tight truncate">
-                  Consultant Ophthalmologist
-                </div>
-              </div>
+              <img src={logo} alt="Amera Eyecare" width={150} height={70} className="block h-auto w-[124px] sm:w-[136px] lg:w-[150px]" />
             </button>
 
             {/* Desktop Nav */}
-            <nav className="hidden md:flex items-center gap-7 lg:gap-8">
+            <nav className="hidden lg:flex items-center gap-6 xl:gap-8">
               {navLinks.map((link) => (
                 <button
                   key={link.href}
@@ -86,7 +77,7 @@ export default function Navbar() {
             </nav>
 
             {/* Desktop CTA & Accessibility Controls */}
-            <div className="hidden md:flex items-center gap-3">
+            <div className="hidden lg:flex items-center gap-3">
               <div className="flex items-center bg-brand-section p-1 rounded-xl border border-brand-border text-xs font-semibold text-brand-dark">
                 <button
                   onClick={() => document.documentElement.setAttribute('data-font-size', 'sm')}
@@ -124,7 +115,7 @@ export default function Navbar() {
             {/* Mobile Toggle */}
             <button
               aria-label="Toggle menu"
-              className="md:hidden w-11 h-11 rounded-xl border border-brand-border bg-white/80 backdrop-blur-sm flex items-center justify-center text-brand-dark hover:text-brand-primary transition-colors flex-shrink-0"
+              className="lg:hidden w-11 h-11 rounded-xl border border-brand-border bg-white/80 backdrop-blur-sm flex items-center justify-center text-brand-dark hover:text-brand-primary transition-colors flex-shrink-0"
               onClick={() => setMobileOpen((prev) => !prev)}
             >
               {mobileOpen ? <X size={22} /> : <Menu size={22} />}
@@ -135,7 +126,7 @@ export default function Navbar() {
 
       {/* Mobile Menu Overlay */}
       <div
-        className={`md:hidden fixed inset-0 z-40 transition-all duration-300 ${
+        className={`lg:hidden fixed inset-0 z-40 transition-all duration-300 ${
           mobileOpen
             ? 'opacity-100 pointer-events-auto'
             : 'opacity-0 pointer-events-none'
@@ -149,26 +140,14 @@ export default function Navbar() {
 
         {/* Drawer */}
         <div
-          className={`absolute top-[72px] left-4 right-4 rounded-3xl border border-brand-border bg-white shadow-2xl overflow-hidden transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+          className={`absolute top-[88px] ${scrolled ? '' : 'md:top-[128px]'} left-4 right-4 max-w-md ml-auto max-h-[calc(100vh-140px)] overflow-y-auto rounded-3xl border border-brand-border bg-white shadow-2xl transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
             mobileOpen
               ? 'translate-y-0 opacity-100'
               : '-translate-y-4 opacity-0'
           }`}
         >
           <div className="px-5 py-5 border-b border-brand-border bg-brand-bg">
-            <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-2xl bg-brand-primary flex items-center justify-center shadow-button">
-                <Eye size={18} className="text-white" />
-              </div>
-              <div className="min-w-0">
-                <div className="font-bold text-brand-dark text-sm leading-tight">
-                  Dr. Nishani Amerasinghe
-                </div>
-                <div className="text-xs text-brand-soft leading-tight">
-                  Consultant Ophthalmologist
-                </div>
-              </div>
-            </div>
+            <img src={logo} alt="Amera Eyecare" width={128} height={60} className="block h-auto w-[128px]" />
           </div>
 
           <div className="px-4 py-4 space-y-2">

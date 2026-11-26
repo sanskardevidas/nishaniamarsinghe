@@ -5,6 +5,7 @@ import about2 from '../assets/images/about2.jpg';
 import about3 from '../assets/images/about3.jpg';
 import {
   CheckCircle,
+  Star,
   Award,
   Stethoscope,
   Building2,
@@ -22,8 +23,6 @@ const expertisePoints = [
   'Specialising in Glaucoma and Cataract Surgery',
   'Expert in SLT, trabeculectomy, tube surgery, and MIGS',
   'Complex cataract surgeon using innovative modern techniques',
-  'President of the UK & Eire Glaucoma Society',
-  'Thousands of cataract and glaucoma procedures with a very low complication rate',
 ];
 
 const hospitals = [
@@ -202,9 +201,9 @@ export default function About() {
 
   return (
     <>
-      <section id="about" ref={ref} className="py-24 bg-[#f3f2ef]">
+      <section id="about" ref={ref} className="pt-10 sm:pt-12 pb-24 bg-[#f3f2ef]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center intro-grid">
             <div className="about-reveal reveal-left relative order-2 lg:order-1">
               <div className="relative">
                 <div className="absolute -top-6 -left-6 w-48 h-48 bg-[#a5b387] rounded-3xl" />
@@ -217,10 +216,10 @@ export default function About() {
                   />
                 </div>
 
-                <div className="absolute -bottom-6 -right-6 bg-brand-dark text-white rounded-2xl shadow-float border border-brand-dark p-5 max-w-[240px]">
+                <div className="absolute -bottom-6 right-2 lg:-right-6 bg-brand-dark text-white rounded-2xl shadow-float border border-brand-dark p-5 max-w-[240px]">
                   <div className="flex items-center gap-2 mb-2">
                     <Award size={18} className="text-white" />
-                    <span className="font-bold text-white text-sm">Professional Focus</span>
+                    <span className="font-semibold text-white text-sm">Professional Focus</span>
                   </div>
                   <div className="space-y-1">
                     <div className="text-xs text-white">Glaucoma</div>
@@ -229,7 +228,7 @@ export default function About() {
                   </div>
                 </div>
 
-                <div className="absolute top-8 -right-4 bg-white rounded-2xl shadow-float border border-brand-border px-4 py-3">
+                <div className="absolute top-8 right-2 lg:-right-4 bg-white rounded-2xl shadow-float border border-brand-border px-4 py-3">
                   <div className="flex items-center gap-2">
                     <Stethoscope size={16} className="text-brand-primary" />
                     <span className="font-semibold text-brand-dark text-xs">Glaucoma Specialist</span>
@@ -245,10 +244,38 @@ export default function About() {
                 </span>
               </div>
 
-              <h2 className="about-reveal reveal stagger-1 text-4xl font-bold text-brand-dark mb-5 tracking-tight leading-tight">
+              <h2 className="about-reveal reveal stagger-1 text-4xl font-normal text-brand-dark mb-5 tracking-tight leading-tight">
                 Dedicated to Excellence in
                 <span className="gradient-text"> Ophthalmic Care</span>
               </h2>
+
+              <div className="about-reveal reveal stagger-2 intro-creds">
+                <div className="flex flex-wrap items-center gap-3">
+                  <span className="inline-flex items-center gap-2 text-brand-dark text-xs font-semibold px-4 py-2 rounded-full border border-brand-primary">
+                    <span className="w-1.5 h-1.5 rounded-full bg-brand-primary" />
+                    NHS Consultant Ophthalmologist
+                  </span>
+                </div>
+                <div className="intro-president bg-white rounded-2xl shadow-card flex items-center gap-3 px-4 py-3">
+                  <div className="w-10 h-10 rounded-xl bg-brand-accent flex items-center justify-center flex-shrink-0">
+                    <Star size={16} className="text-brand-primary fill-brand-primary" />
+                  </div>
+                  <div>
+                    <div className="font-semibold text-brand-dark text-sm">President</div>
+                    <div className="font-light text-[#3d445a] text-xs">UK &amp; Eire Glaucoma Society</div>
+                  </div>
+                </div>
+                <div className="intro-stats">
+                  <div>
+                    <div className="intro-num font-normal text-brand-dark">20+</div>
+                    <div className="font-light text-[#3d445a] text-sm">Years Experience</div>
+                  </div>
+                  <div>
+                    <div className="intro-num font-normal text-brand-dark">1000s</div>
+                    <div className="font-light text-[#3d445a] text-sm">Procedures Performed</div>
+                  </div>
+                </div>
+              </div>
 
               <p className="about-reveal reveal stagger-2 text-brand-dark leading-relaxed mb-4">
                 Ms Amerasinghe is a full time Consultant Ophthalmic Surgeon based at the University
@@ -324,7 +351,7 @@ export default function About() {
                   <p className="text-xs font-semibold uppercase tracking-widest text-brand-primary mb-1">
                     About Ms Amerasinghe
                   </p>
-                  <h3 className="text-2xl sm:text-3xl font-bold text-brand-dark">
+                  <h3 className="text-2xl sm:text-3xl font-normal text-brand-dark">
                     Consultant Ophthalmic Surgeon
                   </h3>
                 </div>
@@ -357,7 +384,7 @@ export default function About() {
                 <div className="space-y-10">
                   {aboutSections.map((section, index) => (
                     <div key={index} className="space-y-4">
-                      <h4 className="text-xl sm:text-2xl font-bold text-brand-dark">
+                      <h4 className="text-xl sm:text-2xl font-normal text-brand-dark">
                         {section.heading}
                       </h4>
 
@@ -386,7 +413,7 @@ export default function About() {
                   <div className="space-y-4">
                     <div className="flex items-center gap-2">
                       <GraduationCap size={18} className="text-brand-primary" />
-                      <h4 className="text-xl sm:text-2xl font-bold text-brand-dark">
+                      <h4 className="text-xl sm:text-2xl font-normal text-brand-dark">
                         Qualifications
                       </h4>
                     </div>
@@ -406,7 +433,7 @@ export default function About() {
                   <div className="space-y-4">
                     <div className="flex items-center gap-2">
                       <Award size={18} className="text-brand-primary" />
-                      <h4 className="text-xl sm:text-2xl font-bold text-brand-dark">
+                      <h4 className="text-xl sm:text-2xl font-normal text-brand-dark">
                         Memberships
                       </h4>
                     </div>
@@ -465,7 +492,7 @@ export default function About() {
                   <p className="text-xs font-semibold uppercase tracking-widest text-brand-primary mb-1">
                     Publications / Presentations
                   </p>
-                  <h3 className="text-2xl sm:text-3xl font-bold text-brand-dark">
+                  <h3 className="text-2xl sm:text-3xl font-normal text-brand-dark">
                     Academic & Speaking Highlights
                   </h3>
                 </div>
@@ -499,7 +526,7 @@ export default function About() {
                   <div className="space-y-4">
                     <div className="flex items-center gap-2">
                       <Mic size={18} className="text-brand-primary" />
-                      <h4 className="text-xl sm:text-2xl font-bold text-brand-dark">
+                      <h4 className="text-xl sm:text-2xl font-normal text-brand-dark">
                         Invited International Lectures / Presentations
                       </h4>
                     </div>
@@ -519,7 +546,7 @@ export default function About() {
                   <div className="space-y-4">
                     <div className="flex items-center gap-2">
                       <Mic size={18} className="text-brand-primary" />
-                      <h4 className="text-xl sm:text-2xl font-bold text-brand-dark">
+                      <h4 className="text-xl sm:text-2xl font-normal text-brand-dark">
                         Invited Regional / National Lectures / Presentations
                       </h4>
                     </div>
@@ -539,7 +566,7 @@ export default function About() {
                   <div className="space-y-4">
                     <div className="flex items-center gap-2">
                       <BookOpen size={18} className="text-brand-primary" />
-                      <h4 className="text-xl sm:text-2xl font-bold text-brand-dark">
+                      <h4 className="text-xl sm:text-2xl font-normal text-brand-dark">
                         Book Chapters
                       </h4>
                     </div>
@@ -559,7 +586,7 @@ export default function About() {
                   <div className="space-y-4">
                     <div className="flex items-center gap-2">
                       <FileText size={18} className="text-brand-primary" />
-                      <h4 className="text-xl sm:text-2xl font-bold text-brand-dark">
+                      <h4 className="text-xl sm:text-2xl font-normal text-brand-dark">
                         Publications
                       </h4>
                     </div>
@@ -587,7 +614,7 @@ export default function About() {
                               </span>
                             </div>
 
-                            <h5 className="text-white text-2xl sm:text-3xl font-bold mb-2">
+                            <h5 className="text-white text-2xl sm:text-3xl font-semibold mb-2">
                               View Full Publications List
                             </h5>
 

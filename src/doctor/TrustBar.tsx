@@ -30,8 +30,8 @@ export default function TrustBar() {
   }, []);
 
   return (
-    <section ref={ref} className="relative z-10 -mt-8 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-5xl mx-auto">
+    <section ref={ref} className="relative z-10 bg-[#f3f2ef]">
+      <div className="max-w-7xl mx-auto -mt-4 px-4 sm:px-6 lg:px-8">
         <div className="bg-white rounded-2xl shadow-float border border-brand-border p-2">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-1">
             {items.map(({ icon: Icon, value, label }, i) => (

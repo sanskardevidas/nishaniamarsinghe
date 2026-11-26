@@ -24,9 +24,9 @@ export default function DoctorWelcome() {
       <main>
         <Hero />
         <TrustBar />
+        <About />
         <Services />
         <VisionSimulator />
-        <About />
         <WhyChoose />
         <DoctorSpotlight />
         <TreatmentProcess />
