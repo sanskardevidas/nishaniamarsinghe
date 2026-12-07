@@ -210,7 +210,7 @@ export default function Services() {
               const Icon = service.icon;
               const selected = selectedId === service.id;
               return (
-                <div key={service.id} className="service-reveal reveal">
+                <div key={service.id} id={`service-${service.id}`} className="service-reveal reveal">
                   <div
                     className="sv-card h-full rounded-3xl relative overflow-hidden shadow-card"
                     data-selected={selected}

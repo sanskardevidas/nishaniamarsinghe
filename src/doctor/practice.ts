@@ -13,3 +13,10 @@ export const PRACTICE = {
 
 // TODO: Nishani to confirm wording
 export const UKEGS_TITLE = 'Past President, UK & Eire Glaucoma Society (2024)';
+
+// Services offered, matching the cards in the Services section (ids are used for anchors).
+export const SERVICES = [
+  { id: 'glaucoma', label: 'Glaucoma & MIGS' },
+  { id: 'cataract', label: 'Cataract Surgery' },
+  { id: 'general', label: 'General Ophthalmology' },
+];

@@ -1,8 +1,6 @@
-import { Link } from 'react-router-dom';
 import { ArrowRight, Mail, MapPin, Phone } from 'lucide-react';
 import logo from '../assets/images/amera-logo-icon-reversed.svg';
-import { services } from '../data/services';
-import { PRACTICE } from './practice';
+import { PRACTICE, SERVICES } from './practice';
 
 // Contact details come from the shared practice config.
 const PHONE_TEXT = PRACTICE.phone;
@@ -16,13 +14,6 @@ const quickLinks = [
   { label: 'Our practice', href: '#locations' },
   { label: 'Contact', href: '#appointment' },
 ];
-
-const serviceLinks = [
-  { label: 'Eye examinations', id: 'eye-examinations' },
-  { label: 'Contact lenses', id: 'contact-lenses' },
-  { label: 'Eyewear styling', id: 'eyewear-styling' },
-  { label: 'Ongoing eyecare', id: 'ongoing-eyecare' },
-].filter((l) => services.some((s) => s.id === l.id));
 
 const hasAddress = Boolean(PRACTICE.address && PRACTICE.postcode);
 const directionsHref = hasAddress
@@ -67,9 +58,9 @@ export default function SiteFooter() {
           <nav className="fo-col" aria-label="Eyecare services">
             <h2 className="fo-h">Eyecare services</h2>
             <ul className="fo-nav">
-              {serviceLinks.map((l) => (
+              {SERVICES.map((l) => (
                 <li key={l.id}>
-                  <Link to={`/services#${l.id}`}>{l.label}</Link>
+                  <a href={`#service-${l.id}`}>{l.label}</a>
                 </li>
               ))}
             </ul>

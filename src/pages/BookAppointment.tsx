@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { FormEvent } from 'react';
+import { SERVICES } from '../doctor/practice';
 
 /**
  * Booking requests are sent to this URL (JSON POST) when it is configured, e.g. via
@@ -36,7 +37,7 @@ const rules: { id: Field; message: string; ok: (v: string, min: string) => boole
   { id: 'time', message: 'Select a preferred time.', ok: (v) => v !== '' },
 ];
 
-const types = ['Eye examination', 'Contact lenses', 'Eyewear styling', 'Ongoing eyecare', 'Not sure yet'];
+const types = [...SERVICES.map((s) => s.label), 'Not sure yet'];
 
 type Status = { kind: 'success' | 'notice' | 'error'; text: string } | null;
 

@@ -4,12 +4,9 @@ import { PRACTICE } from './practice';
 
 const hasPhone = Boolean(PRACTICE.phone && PRACTICE.phoneHref);
 
-// Existing source claims, carried over as written; not verified for Amera.
-const facts = [
-  { title: 'Same Week', label: 'Appointments Available' },
-  { title: 'All Insurers', label: 'Accepted' },
-  { title: 'NHS & Private', label: 'Pathways Available' },
-];
+// TODO: confirm with Nishani
+// "Same Week Appointments Available" and "All Insurers Accepted" were removed as unconfirmed.
+const facts = [{ title: 'NHS & Private', label: 'Pathways Available' }];
 
 export default function FinalCTA() {
   const ref = useRef<HTMLElement>(null);

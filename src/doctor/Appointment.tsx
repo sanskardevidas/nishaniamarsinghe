@@ -1,8 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { FormEvent } from 'react';
 import { ArrowRight, Check, Clock, Mail, MapPin, Phone } from 'lucide-react';
-import { services } from '../data/services';
-import { PRACTICE } from './practice';
+import { PRACTICE, SERVICES } from './practice';
 
 /**
  * Requests are sent as a JSON POST to VITE_BOOKING_ENDPOINT when it is configured.
@@ -207,8 +206,8 @@ export default function Appointment() {
                         <label htmlFor="ap-service">Service <span>(required)</span></label>
                         <select {...common('service')} value={values.service} onChange={(e) => set('service', e.target.value)} required>
                           <option value="">Select a service</option>
-                          {services.map((s) => (
-                            <option key={s.id} value={s.title}>{s.title}</option>
+                          {SERVICES.map((s) => (
+                            <option key={s.id} value={s.label}>{s.label}</option>
                           ))}
                         </select>
                         {err('service')}

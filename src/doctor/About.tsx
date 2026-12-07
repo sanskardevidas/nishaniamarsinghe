@@ -84,7 +84,7 @@ const aboutSections = [
     heading: 'Experience, Training & Research',
     image: about2,
     content: [
-      'Miss Amerasinghe is highly experienced in cataract and glaucoma surgery, with a very low complication rate.',
+      'Miss Amerasinghe is highly experienced in cataract and glaucoma surgery.',
       'She graduated from the Imperial College School of Medicine at St Mary’s, London, in 1998.',
       'She trained on the Wessex Ophthalmology Rotation where she additionally completed an Advanced Speciality (Glaucoma) Training Opportunity between Southampton and Portsmouth Hospitals.',
       'Subsequently, she undertook a further 2 years advanced training as a Clinical Glaucoma Research Fellow at the world renowned Singapore National Eye Centre, and a Clinical Glaucoma fellowship at the internationally acclaimed Moorfields Eye Hospital, London.',
@@ -281,8 +281,7 @@ export default function About() {
               </p>
 
               <p className="about-reveal reveal stagger-4 text-brand-dark leading-relaxed mb-7">
-                Miss Amerasinghe is highly experienced in cataract and glaucoma surgery, with a very low
-                complication rate.
+                Miss Amerasinghe is highly experienced in cataract and glaucoma surgery.
               </p>
 
               <div className="about-reveal reveal stagger-5 space-y-2.5 mb-8">
