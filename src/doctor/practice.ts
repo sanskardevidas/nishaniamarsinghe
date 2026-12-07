@@ -10,3 +10,6 @@ export const PRACTICE = {
   phoneHref: 'tel:+442380000000',
   email: 'hello@themedicalpa.co.uk',
 };
+
+// TODO: Nishani to confirm wording
+export const UKEGS_TITLE = 'Past President, UK & Eire Glaucoma Society (2024)';

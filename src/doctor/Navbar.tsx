@@ -2,6 +2,9 @@ import { useEffect, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import logo from '../assets/images/amera-logo.svg';
 
+// Official æ monogram. Swap the file at this one path to change the symbol (header + favicon).
+const ICON_SRC = '/brand/amera-icon.svg';
+
 const navLinks = [
   { label: 'Home', href: '#home' },
   { label: 'About', href: '#about' },
@@ -59,7 +62,8 @@ export default function Navbar() {
               className="flex items-center flex-shrink-0 py-2 pr-4"
               aria-label="Amera Eyecare: back to top"
             >
-              <img src={logo} alt="Amera Eyecare" width={150} height={70} className="block h-auto w-[124px] sm:w-[136px] lg:w-[150px]" />
+              <img src={ICON_SRC} alt="" width={56} height={56} className="block flex-shrink-0 w-11 h-11 sm:w-12 sm:h-12 xl:w-14 xl:h-14 mr-2.5 xl:mr-3" />
+              <img src={logo} alt="Amera Eyecare" width={150} height={70} className="block h-auto w-[124px] sm:w-[132px] xl:w-[150px]" />
             </button>
 
             {/* Desktop Nav */}
@@ -147,7 +151,10 @@ export default function Navbar() {
           }`}
         >
           <div className="px-5 py-5 border-b border-brand-border bg-brand-bg">
-            <img src={logo} alt="Amera Eyecare" width={128} height={60} className="block h-auto w-[128px]" />
+            <div className="flex items-center gap-3">
+              <img src={ICON_SRC} alt="" width={44} height={44} className="block w-11 h-11" />
+              <img src={logo} alt="Amera Eyecare" width={128} height={60} className="block h-auto w-[128px]" />
+            </div>
           </div>
 
           <div className="px-4 py-4 space-y-2">

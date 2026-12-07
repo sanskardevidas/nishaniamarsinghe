@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, Mail, MapPin, Phone } from 'lucide-react';
-import logo from '../assets/images/amera-logo-reversed.svg';
+import logo from '../assets/images/amera-logo-icon-reversed.svg';
 import { services } from '../data/services';
 import { PRACTICE } from './practice';
 
@@ -35,7 +35,7 @@ export default function SiteFooter() {
       <div className="fo-wrap">
         <div className="fo-grid">
           <div className="fo-col">
-            <img className="fo-logo" src={logo} alt="Amera Eyecare" width={160} height={75} />
+            <img className="fo-logo" src={logo} alt="Amera Eyecare" width={160} height={120} />
             <p className="fo-desc">Thoughtful eyecare. A more personal approach.</p>
             <ul className="fo-list">
               <li>

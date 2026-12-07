@@ -249,7 +249,7 @@ export default function WhyChoose() {
         <div className="text-center mb-16">
           <div className="why-reveal reveal inline-flex items-center gap-2 bg-[#a5b387] text-brand-dark text-xs font-semibold px-4 py-2 rounded-full border border-[#a5b387] mb-4">
             <ShieldCheck size={12} className="text-brand-dark" />
-            Why Choose Dr. Amerasinghe
+            Why Choose Miss Amerasinghe
           </div>
           <h2 className="why-reveal reveal stagger-1 text-4xl sm:text-5xl font-bold text-brand-dark mb-4 tracking-tight">
             The Standard of Care You Deserve
@@ -260,7 +260,7 @@ export default function WhyChoose() {
           </p>
         </div>
 
-        <div role="group" aria-roledescription="carousel" aria-label="Why choose Dr. Amerasinghe">
+        <div role="group" aria-roledescription="carousel" aria-label="Why choose Miss Amerasinghe">
           <div ref={viewRef} className="wc-view">
             <div ref={trackRef} className="wc-track">
               {[0, 1, 2].flatMap((set) =>

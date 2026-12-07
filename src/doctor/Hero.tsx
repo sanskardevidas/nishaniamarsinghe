@@ -2,6 +2,12 @@ import { useEffect, useRef } from 'react';
 import { ArrowRight, ChevronDown } from 'lucide-react';
 import nishaniImg from '../assets/images/nishani.jpg';
 
+// HERO_IMAGE_PLACEHOLDER: replace the photo and alt text here once the lifestyle image is ready.
+const HERO_IMAGE_PLACEHOLDER = {
+  src: nishaniImg,
+  alt: 'Miss Nishani Amerasinghe - Consultant Ophthalmologist',
+};
+
 export default function Hero() {
   const containerRef = useRef<HTMLElement>(null);
 
@@ -72,8 +78,8 @@ export default function Hero() {
 
                   <div className="absolute inset-0 overflow-hidden rounded-[2rem]">
                     <img
-                      src={nishaniImg}
-                      alt="Dr. Nishani Amerasinghe - Consultant Ophthalmologist"
+                      src={HERO_IMAGE_PLACEHOLDER.src}
+                      alt={HERO_IMAGE_PLACEHOLDER.alt}
                       className="w-full h-full object-cover object-[center_24%]"
                     />
                   </div>

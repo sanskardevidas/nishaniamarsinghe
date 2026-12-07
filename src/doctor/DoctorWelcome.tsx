@@ -2,7 +2,6 @@ import './doctor-welcome.css';
 import TopBar from './TopBar';
 import Navbar from './Navbar';
 import Hero from './Hero';
-import TrustBar from './TrustBar';
 import Services from './Services';
 import VisionSimulator from './VisionSimulator';
 import About from './About';
@@ -16,6 +15,9 @@ import FAQ from './FAQ';
 import FinalCTA from './FinalCTA';
 import SiteFooter from './SiteFooter';
 
+// Placeholder reviews stay in the code; switch on only once real, consented reviews exist.
+const SHOW_REVIEWS = false;
+
 export default function DoctorWelcome() {
   return (
     <div className="dw">
@@ -23,14 +25,13 @@ export default function DoctorWelcome() {
       <Navbar />
       <main>
         <Hero />
-        <TrustBar />
         <About />
         <Services />
         <VisionSimulator />
         <WhyChoose />
         <DoctorSpotlight />
         <TreatmentProcess />
-        <Testimonials />
+        {SHOW_REVIEWS && <Testimonials />}
         <Locations />
         <Appointment />
         <FAQ />

@@ -14,6 +14,9 @@ interface ConditionOption {
   blurAmount: string;
   tunnelVision: boolean;
   clearImg: string;
+  /** Wording for the right-hand (treated) side. Illustrative only: no promised outcome. */
+  afterPhrase: string;
+  afterLabel: string;
 }
 
 const conditions: ConditionOption[] = [
@@ -27,6 +30,8 @@ const conditions: ConditionOption[] = [
     blurAmount: 'blur(7px) brightness(0.85) contrast(0.8)',
     tunnelVision: false,
     clearImg: cataractImg,
+    afterPhrase: 'how vision can look once a cataract is treated',
+    afterLabel: 'Once a cataract is treated',
   },
   {
     id: 'glaucoma',
@@ -38,6 +43,8 @@ const conditions: ConditionOption[] = [
     blurAmount: 'blur(2px) contrast(0.9)',
     tunnelVision: true,
     clearImg: aboutImg,
+    afterPhrase: 'how vision can look when glaucoma is treated before sight is lost',
+    afterLabel: 'With glaucoma treated early',
   },
   {
     id: 'refractive',
@@ -49,6 +56,8 @@ const conditions: ConditionOption[] = [
     blurAmount: 'blur(9px) saturate(0.8)',
     tunnelVision: false,
     clearImg: eyeGeneralImg,
+    afterPhrase: 'how vision can look once refractive blur is corrected',
+    afterLabel: 'Once blur is corrected',
   },
 ];
 
@@ -126,7 +135,7 @@ export default function VisionSimulator() {
             Vision Clarity <span className="gradient-text">Simulator</span>
           </h2>
           <p className="text-brand-soft text-base sm:text-lg max-w-2xl mx-auto">
-            Drag the slider below to compare how vision looks with untreated eye conditions versus restored clarity after specialist treatment.
+            Drag the slider below to compare how vision looks with untreated eye conditions versus {selectedCondition.afterPhrase}.
           </p>
         </div>
 
@@ -178,13 +187,13 @@ export default function VisionSimulator() {
             <div className="absolute inset-0 w-full h-full">
               <img
                 src={selectedCondition.clearImg}
-                alt="Restored Clear Vision"
+                alt={`Illustration of ${selectedCondition.afterPhrase}`}
                 draggable={false}
                 className="w-full h-full object-cover"
               />
               <div className="absolute top-4 right-4 bg-brand-primary text-black text-xs font-bold px-3 py-1.5 rounded-full shadow-md flex items-center gap-1.5">
                 <CheckCircle2 size={13} />
-                Post-Treatment Clear Vision
+                {selectedCondition.afterLabel}
               </div>
             </div>
 
@@ -228,6 +237,8 @@ export default function VisionSimulator() {
               </div>
             </div>
           </div>
+
+          <p className="mt-3 text-center text-sm font-semibold text-black">Illustration only; individual results vary</p>
 
           {/* Condition Details Card */}
           <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6 items-center pt-4 border-t border-black/20">

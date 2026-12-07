@@ -17,7 +17,7 @@ const steps = [
   },
   {
     title: 'Personalised treatment plan',
-    description: 'Dr. Amerasinghe discusses all findings and options with you, creating a treatment plan tailored to your individual needs and circumstances.',
+    description: 'Miss Amerasinghe discusses all findings and options with you, creating a treatment plan tailored to your individual needs and circumstances.',
   },
   {
     title: 'Treatment & follow-up',

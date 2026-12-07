@@ -58,7 +58,7 @@ export default function FinalCTA() {
 
             <p className="cta-reveal reveal stagger-2 fc-p font-light text-[#e7e4de]">
               Don't delay your eye health. Whether you have concerns about glaucoma, cataracts, or simply
-              want a specialist review — Dr. Amerasinghe is here to help.
+              want a specialist review — Miss Amerasinghe is here to help.
             </p>
 
             <div className="cta-reveal reveal stagger-3 fc-actions">

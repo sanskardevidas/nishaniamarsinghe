@@ -21,7 +21,7 @@ export default function Hero() {
         </div>
       </div>
       <div className="imgwrap">
-        <img className="imgfill" src={nishani} alt="Dr. Nishani Amerasinghe" />
+        <img className="imgfill" src={nishani} alt="Miss Nishani Amerasinghe" />
       </div>
     </section>
   );

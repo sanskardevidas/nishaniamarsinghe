@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link, Outlet } from 'react-router-dom';
 import ScrollManager from './ScrollManager';
 import logo from '../assets/images/amera-logo.svg';
-import logoReversed from '../assets/images/amera-logo-reversed.svg';
+import logoReversed from '../assets/images/amera-logo-icon-reversed.svg';
 import { PRACTICE } from '../doctor/practice';
 
 function Header() {
@@ -25,8 +25,11 @@ function Header() {
           checked={open}
           onChange={(e) => setOpen(e.target.checked)}
         />
-        <Link className="logo" to="/" aria-label="Amera Eyecare, home" onClick={close}>
-          <img src={logo} alt="" />
+        <Link className="brand" to="/" aria-label="Amera Eyecare, home" onClick={close}>
+          <img className="brand-icon" src="/brand/amera-icon.svg" alt="" />
+          <span className="logo">
+            <img src={logo} alt="" />
+          </span>
         </Link>
         <label className="burger" htmlFor="tg" aria-label="Menu">
           <i></i>

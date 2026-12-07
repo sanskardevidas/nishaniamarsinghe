@@ -3,12 +3,12 @@ import { Minus, Plus } from 'lucide-react';
 
 const faqs = [
   {
-    question: 'Do I need a referral to see Dr. Amerasinghe?',
+    question: 'Do I need a referral to see Miss Amerasinghe?',
     answer: 'For NHS care, you will need a referral from your GP or optometrist. For private consultations, you can self-refer by contacting us directly. We also accept referrals from other specialists.',
   },
   {
     question: 'What should I expect at my first appointment?',
-    answer: 'Your first appointment will typically last 45–60 minutes. Dr. Amerasinghe will take a full medical history, perform a comprehensive eye examination including visual acuity, pressure measurements, OCT scan, and visual fields testing as appropriate.',
+    answer: 'Your first appointment will typically last 45–60 minutes. Miss Amerasinghe will take a full medical history, perform a comprehensive eye examination including visual acuity, pressure measurements, OCT scan, and visual fields testing as appropriate.',
   },
   {
     question: 'Is cataract surgery covered by the NHS?',

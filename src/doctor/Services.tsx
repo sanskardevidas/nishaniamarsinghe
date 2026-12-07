@@ -16,7 +16,7 @@ const services = [
     icon: Eye,
     title: 'Specialist Glaucoma Care & MIGS',
     shortDescription:
-      'Providing a comprehensive glaucoma service covering assessment, monitoring, medical and surgical management including advanced MIGS techniques and one stop clinics. Ms Amerasinghe is specialist trained and highly experienced in all aspects of glaucoma care.',
+      'Providing a comprehensive glaucoma service covering assessment, monitoring, medical and surgical management including advanced MIGS techniques and one stop clinics. Miss Amerasinghe is specialist trained and highly experienced in all aspects of glaucoma care.',
     tags: ['Assessment', 'Monitoring', 'Medical Care', 'Surgery', 'MIGS'],
     modalSections: [
       {
@@ -52,7 +52,7 @@ const services = [
     icon: Scissors,
     title: 'Premium Cataract Surgery',
     shortDescription:
-      'Ms Amerasinghe provides a personalised service for cataract surgery. She uses the latest safest techniques, including specialist lens insertion, with surgical expertise delivering excellent vision results and minimal recovery downtime.',
+      'Miss Amerasinghe provides a personalised service for cataract surgery. She uses the latest safest techniques, including specialist lens insertion, with surgical expertise delivering excellent vision results and minimal recovery downtime.',
     tags: ['Cataract Surgery', 'Specialist Lens', 'Personalised Care', 'Day Case'],
     modalSections: [
       {
@@ -67,7 +67,7 @@ const services = [
         heading: 'What Does Surgery Involve?',
         image: about4Img,
         content: [
-          'Ms Amerasinghe employs advanced lens replacement techniques, meaning most day-case procedures take under 20 minutes.',
+          'Miss Amerasinghe employs advanced lens replacement techniques, meaning most day-case procedures take under 20 minutes.',
           'The procedure is normally performed awake with local anaesthetic drops in the eye, ensuring a quick recovery and comfortable experience.'
         ]
       },
@@ -86,14 +86,14 @@ const services = [
     icon: Search,
     title: 'General Ophthalmology',
     shortDescription:
-      'Having been an Ophthalmologist for over 2 decades, Ms Amerasinghe has a wealth of experience in comprehensive eye complaints, routine consultations, and emergency eye conditions.',
+      'Miss Amerasinghe has a wealth of experience in comprehensive eye complaints, routine consultations, and emergency eye conditions.',
     tags: ['General Eye Care', 'Urgent Cases', 'Routine Consultations'],
     modalSections: [
       {
         heading: 'General Ophthalmology Care',
         image: about6Img,
         content: [
-          'Ms Amerasinghe offers expert evaluation and management for a wide variety of ocular symptoms and concerns.',
+          'Miss Amerasinghe offers expert evaluation and management for a wide variety of ocular symptoms and concerns.',
           'Focused on accurate diagnosis, clear explanation, and reassuring, expert-led treatment plans.'
         ]
       }

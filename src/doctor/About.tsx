@@ -18,6 +18,8 @@ import {
   ExternalLink,
 } from 'lucide-react';
 
+import { UKEGS_TITLE } from './practice';
+
 const expertisePoints = [
   'Full-time Consultant Ophthalmic Surgeon at University Hospital Southampton NHS Foundation Trust',
   'Specialising in Glaucoma and Cataract Surgery',
@@ -69,19 +71,20 @@ const memberships = [
 
 const aboutSections = [
   {
-    heading: 'About Ms Amerasinghe',
+    heading: 'About Miss Amerasinghe',
     image: about1,
     content: [
-      'Ms Amerasinghe is a full time Consultant Ophthalmic Surgeon based at the University Hospital Southampton NHS Foundation Trust, specialising in Glaucoma and Cataract Surgery.',
+      'Miss Amerasinghe is a full time Consultant Ophthalmic Surgeon based at the University Hospital Southampton NHS Foundation Trust, specialising in Glaucoma and Cataract Surgery.',
       'She is one of the leading experts in Glaucoma in the UK, employing the latest medical and surgical techniques including lasers (SLT), conventional glaucoma surgery (tube and trabeculectomy), and minimally invasive glaucoma surgery (MIGS). She is also an expert complex cataract surgeon using the latest innovative techniques.',
-      'The role of President of the UK & Eire Glaucoma Society is a testament to the respect Ms Amerasinghe holds within the Glaucoma speciality. She is working hard to promote the exchange of knowledge between glaucoma specialists, stimulate glaucoma research, promote the sub-speciality to trainees, and protect the interests of those touched by glaucoma.',
+      // TODO: Nishani to confirm wording
+      'Her role as Past President of the UK & Eire Glaucoma Society (2024) is a testament to the respect Miss Amerasinghe holds within the Glaucoma speciality. In that role she worked to promote the exchange of knowledge between glaucoma specialists, stimulate glaucoma research, promote the sub-speciality to trainees, and protect the interests of those touched by glaucoma.',
     ],
   },
   {
     heading: 'Experience, Training & Research',
     image: about2,
     content: [
-      'Ms Amerasinghe has been performing cataract and glaucoma surgery for more than 20 years, having done thousands of procedures with a very low complication rate.',
+      'Miss Amerasinghe is highly experienced in cataract and glaucoma surgery, with a very low complication rate.',
       'She graduated from the Imperial College School of Medicine at St Mary’s, London, in 1998.',
       'She trained on the Wessex Ophthalmology Rotation where she additionally completed an Advanced Speciality (Glaucoma) Training Opportunity between Southampton and Portsmouth Hospitals.',
       'Subsequently, she undertook a further 2 years advanced training as a Clinical Glaucoma Research Fellow at the world renowned Singapore National Eye Centre, and a Clinical Glaucoma fellowship at the internationally acclaimed Moorfields Eye Hospital, London.',
@@ -94,9 +97,9 @@ const aboutSections = [
     image: about3,
     content: [
       'Teaching and training are a major passion, both locally with trainees and allied healthcare professionals, and internationally with peers. This includes training on the West African College of Surgeons / Moorfields Trabeculectomy Course in Ghana and The Alcon Basic Glaucoma Surgical Course in Barcelona.',
-      'This dedication is reflected in the consistently high feedback scores Ms Amerasinghe receives.',
+      'This dedication is reflected in the consistently high feedback scores Miss Amerasinghe receives.',
       'She has won academic scholarships and prizes throughout her career, published many papers, and reviewed for major Ophthalmology journals.',
-      'Ms Amerasinghe is invited regularly to speak at national and international meetings, especially on Angle Closure and the surgical treatment of Glaucoma.',
+      'Miss Amerasinghe is invited regularly to speak at national and international meetings, especially on Angle Closure and the surgical treatment of Glaucoma.',
       'She can be found on the General Medical Council Specialist Register for Ophthalmology.',
       'She recently undertook the Everest in Alps 2023 endurance challenge to raise money and awareness for Glaucoma, and is often invited to do media interviews on eyecare and glaucoma, including Mail on Sunday, Sky News, ITV, BBC Radio, and others.',
       'She is happily married with three children.',
@@ -211,7 +214,7 @@ export default function About() {
                 <div className="relative rounded-3xl overflow-hidden shadow-float">
                   <img
                     src={aboutImg}
-                    alt="Ms Nishani Amerasinghe"
+                    alt="Miss Nishani Amerasinghe"
                     className="w-full h-[680px] object-cover transition-transform duration-700 hover:scale-105"
                   />
                 </div>
@@ -240,7 +243,7 @@ export default function About() {
             <div className="order-1 lg:order-2">
               <div className="about-reveal reveal mb-4">
                 <span className="inline-flex items-center gap-2 bg-[#e9eddf] text-brand-dark text-xs font-semibold px-4 py-2 rounded-full border border-[#a5b387]">
-                  About Ms Amerasinghe
+                  About Miss Amerasinghe
                 </span>
               </div>
 
@@ -261,24 +264,13 @@ export default function About() {
                     <Star size={16} className="text-brand-primary fill-brand-primary" />
                   </div>
                   <div>
-                    <div className="font-semibold text-brand-dark text-sm">President</div>
-                    <div className="font-light text-[#3d445a] text-xs">UK &amp; Eire Glaucoma Society</div>
-                  </div>
-                </div>
-                <div className="intro-stats">
-                  <div>
-                    <div className="intro-num font-normal text-brand-dark">20+</div>
-                    <div className="font-light text-[#3d445a] text-sm">Years Experience</div>
-                  </div>
-                  <div>
-                    <div className="intro-num font-normal text-brand-dark">1000s</div>
-                    <div className="font-light text-[#3d445a] text-sm">Procedures Performed</div>
+                    <div className="font-semibold text-brand-dark text-sm">{UKEGS_TITLE}</div>
                   </div>
                 </div>
               </div>
 
               <p className="about-reveal reveal stagger-2 text-brand-dark leading-relaxed mb-4">
-                Ms Amerasinghe is a full time Consultant Ophthalmic Surgeon based at the University
+                Miss Amerasinghe is a full time Consultant Ophthalmic Surgeon based at the University
                 Hospital Southampton NHS Foundation Trust, specialising in Glaucoma and Cataract Surgery.
               </p>
 
@@ -289,8 +281,8 @@ export default function About() {
               </p>
 
               <p className="about-reveal reveal stagger-4 text-brand-dark leading-relaxed mb-7">
-                Ms Amerasinghe has been performing cataract and glaucoma surgery for more than 20 years,
-                having done thousands of procedures with a very low complication rate.
+                Miss Amerasinghe is highly experienced in cataract and glaucoma surgery, with a very low
+                complication rate.
               </p>
 
               <div className="about-reveal reveal stagger-5 space-y-2.5 mb-8">
@@ -338,7 +330,7 @@ export default function About() {
       </section>
 
       {openModal && (
-        <div className="fixed inset-0 z-[100]" role="dialog" aria-modal="true" aria-label="About Ms Amerasinghe">
+        <div className="fixed inset-0 z-[100]" role="dialog" aria-modal="true" aria-label="About Miss Amerasinghe">
           <div
             className="absolute inset-0 bg-brand-dark/55 backdrop-blur-sm"
             onClick={() => setOpenModal(false)}
@@ -349,7 +341,7 @@ export default function About() {
               <div className="flex items-center justify-between px-6 sm:px-8 py-5 border-b border-brand-border bg-brand-bg">
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-widest text-brand-primary mb-1">
-                    About Ms Amerasinghe
+                    About Miss Amerasinghe
                   </p>
                   <h3 className="text-2xl sm:text-3xl font-normal text-brand-dark">
                     Consultant Ophthalmic Surgeon
@@ -375,9 +367,6 @@ export default function About() {
                   </span>
                   <span className="text-xs bg-brand-section text-brand-soft px-3 py-1.5 rounded-full">
                     MIGS
-                  </span>
-                  <span className="text-xs bg-brand-section text-brand-soft px-3 py-1.5 rounded-full">
-                    20+ Years Experience
                   </span>
                 </div>
 
