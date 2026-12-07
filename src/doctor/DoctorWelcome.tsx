@@ -15,8 +15,7 @@ import FAQ from './FAQ';
 import FinalCTA from './FinalCTA';
 import SiteFooter from './SiteFooter';
 
-// Placeholder reviews stay in the code; switch on only once real, consented reviews exist.
-const SHOW_REVIEWS = false;
+const SHOW_REVIEWS = true;
 
 export default function DoctorWelcome() {
   return (

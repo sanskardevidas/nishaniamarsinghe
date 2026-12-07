@@ -183,6 +183,9 @@
 .dw .mt-6 {
     margin-top: calc(var(--spacing) * 6);
   }
+.dw .mt-7 {
+    margin-top: calc(var(--spacing) * 7);
+  }
 .dw .mt-8 {
     margin-top: calc(var(--spacing) * 8);
   }
@@ -451,6 +454,9 @@
 .dw .items-center {
     align-items: center;
   }
+.dw .items-start {
+    align-items: flex-start;
+  }
 .dw .justify-between {
     justify-content: space-between;
   }
@@ -521,6 +527,12 @@
     --tw-space-y-reverse: 0;
     margin-block-start: calc(calc(var(--spacing) * 10) * var(--tw-space-y-reverse));
     margin-block-end: calc(calc(var(--spacing) * 10) * calc(1 - var(--tw-space-y-reverse)));
+  }
+.dw .gap-x-4 {
+    column-gap: calc(var(--spacing) * 4);
+  }
+.dw .gap-y-4 {
+    row-gap: calc(var(--spacing) * 4);
   }
 .dw .self-start {
     align-self: flex-start;
@@ -607,6 +619,9 @@
   }
 .dw .bg-\[\#dda731\] {
     background-color: #dda731;
+  }
+.dw .bg-\[\#e7e4de\] {
+    background-color: #e7e4de;
   }
 .dw .bg-\[\#e9eddf\] {
     background-color: #e9eddf;
@@ -974,6 +989,9 @@
   }
 .dw .uppercase {
     text-transform: uppercase;
+  }
+.dw .underline {
+    text-decoration-line: underline;
   }
 .dw .opacity-0 {
     opacity: 0%;
@@ -1525,31 +1543,6 @@ html[data-font-size="xl"]{font-size:125%}
 }
 @media (prefers-reduced-motion:reduce){.dw .jp-node{transition:none}}
 
-/* Patient reviews: navy card; teal on hover/focus/selected (hover/focus suppressed right after a deselect) */
-.dw .rt-card{--bg:#242c40;--fg:#fff;--sub:#e7e4de;--icon:#3a8d8c;--star:#e07856;--rule:#3a8d8c;--ring:#fff;background-color:var(--bg);color:var(--fg);border:1px solid var(--bg);transition:background-color 250ms ease,color 250ms ease,border-color 250ms ease}
-.dw .rt-card[data-selected="true"],.dw .rt-card[data-suppress="false"]:has(:focus-visible){--bg:#3a8d8c;--fg:#000;--sub:#000;--icon:#242c40;--star:#242c40;--rule:#242c40;--ring:#000}
-@media (hover:hover){.dw .rt-card[data-suppress="false"]:hover{--bg:#3a8d8c;--fg:#000;--sub:#000;--icon:#242c40;--star:#242c40;--rule:#242c40;--ring:#000}}
-.dw .rt-icon{color:var(--icon);transition:color 250ms ease}
-.dw .rt-slide .rt-icon{color:var(--star)}
-.dw .rt-text,.dw .rt-name{color:var(--fg);transition:color 250ms ease}
-.dw .rt-loc{color:var(--sub);transition:color 250ms ease}
-.dw .rt-rule{border-top:1px solid var(--rule);transition:border-color 250ms ease}
-.dw .rt-stack{display:grid}
-.dw .rt-slide{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity 300ms ease,visibility 300ms}
-.dw .rt-slide.on{opacity:1;visibility:visible}
-.dw .rt-hit{cursor:pointer;background:transparent}
-.dw .rt-hit:focus-visible{outline:3px solid var(--ring);outline-offset:-6px}
-.dw .rt-dots{display:flex;align-items:center}
-.dw .rt-dot{width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
-.dw .rt-dot::before{content:"";width:14px;height:14px;border-radius:9999px;background:#e7e4de;border:2px solid #242c40;transition:background-color 200ms ease}
-.dw .rt-dot[aria-current="true"]::before{background:#3a8d8c}
-.dw .rt-btn{width:48px;height:48px;border-radius:9999px;display:inline-flex;align-items:center;justify-content:center;color:#242c40;cursor:pointer}
-.dw .rt-prev{background:#a5b387}
-.dw .rt-next{background:#e07856}
-.dw .rt-pp{background:#e7e4de;border:2px solid #242c40}
-.dw .rt-btn:focus-visible,.dw .rt-dot:focus-visible{outline:3px solid #242c40;outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.dw .rt-card,.dw .rt-icon,.dw .rt-text,.dw .rt-name,.dw .rt-loc,.dw .rt-rule,.dw .rt-slide{transition:none}}
-
 /* Locations: single practice */
 .dw .lc-panel{display:grid;grid-template-columns:minmax(0,45fr) minmax(0,55fr);border-radius:4px;overflow:hidden}
 .dw .lc-info{background:#242c40;padding:56px;display:flex;flex-direction:column}
@@ -1742,3 +1735,41 @@ html[data-font-size="xl"]{font-size:125%}
 
 /* Footer service links jump to individual cards: clear the fixed header */
 .dw [id^="service-"]{scroll-margin-top:112px}
+
+
+/* Patient reviews: navy card, teal on hover/focus/selection. Stars stay gold. */
+.dw .rt-card{--bg:#242c40;--fg:#fff;--quote:#3a8d8c;--ring:#fff;background-color:var(--bg);color:var(--fg);touch-action:pan-y pinch-zoom;transition:background-color 250ms ease,color 250ms ease}
+.dw .rt-card[data-selected="true"],.dw .rt-card[data-suppress="false"]:has(:focus-visible){--bg:#3a8d8c;--fg:#000;--quote:#242c40;--ring:#000}
+@media (hover:hover){.dw .rt-card[data-suppress="false"]:hover{--bg:#3a8d8c;--fg:#000;--quote:#242c40;--ring:#000}}
+.dw .rt-quote{display:block;width:56px;height:47px;flex:none;color:var(--quote);transition:color 250ms ease}
+.dw .rt-badge{background:#e07856;color:#242c40;padding:6px 14px;border-radius:9999px;white-space:nowrap}
+.dw .rt-star{color:#dda731}
+.dw .rt-title,.dw .rt-text,.dw .rt-name,.dw .rt-date{color:var(--fg);transition:color 250ms ease}
+.dw .rt-text{white-space:pre-line;overflow-wrap:break-word}
+.dw .rt-stack{position:relative;overflow:hidden;transition:height 400ms ease}
+.dw .rt-slide{position:absolute;top:0;left:0;width:100%;margin:0;visibility:hidden}
+.dw .rt-slide.on{position:relative;visibility:visible}
+.dw .rt-slide.on.next{animation:rt-in-right 400ms ease both}
+.dw .rt-slide.off.next{animation:rt-out-left 400ms ease both}
+.dw .rt-slide.on.back{animation:rt-in-left 400ms ease both}
+.dw .rt-slide.off.back{animation:rt-out-right 400ms ease both}
+@keyframes rt-in-right{from{transform:translateX(100%)}to{transform:none}}
+@keyframes rt-in-left{from{transform:translateX(-100%)}to{transform:none}}
+@keyframes rt-out-left{from{transform:none;visibility:visible}to{transform:translateX(-100%);visibility:hidden}}
+@keyframes rt-out-right{from{transform:none;visibility:visible}to{transform:translateX(100%);visibility:hidden}}
+.dw .rt-hit{cursor:pointer;background:transparent}
+.dw .rt-hit:focus-visible{outline:3px solid var(--ring);outline-offset:-6px}
+.dw .rt-dots{display:flex;align-items:center}
+.dw .rt-dot{width:28px;height:44px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.dw .rt-dot::before{content:"";width:14px;height:14px;border-radius:9999px;background:#fff;border:2px solid #242c40;transition:background-color 200ms ease}
+.dw .rt-dot[aria-current="true"]::before{background:#3a8d8c;border-color:#3a8d8c}
+.dw .rt-btn{width:48px;height:48px;border-radius:9999px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.dw .rt-pp{background:#a5b387;color:#242c40}
+.dw .rt-prev{background:#3a8d8c;color:#fff}
+.dw .rt-next{background:#e07856;color:#242c40}
+.dw .rt-btn:focus-visible,.dw .rt-dot:focus-visible,.dw .rt-link:focus-visible{outline:3px solid #242c40;outline-offset:3px}
+.dw .rt-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;color:#242c40;text-align:center;text-decoration:underline;text-decoration-color:#3a8d8c;text-underline-offset:5px}
+.dw .rt-link:hover{text-decoration-thickness:2px}
+.dw .rt-link svg{flex:none}
+@media (max-width:639px){.dw .rt-quote{width:40px;height:34px}}
+@media (prefers-reduced-motion:reduce){.dw .rt-stack,.dw .rt-card,.dw .rt-quote,.dw .rt-title,.dw .rt-text,.dw .rt-name,.dw .rt-date,.dw .rt-dot::before{transition:none}.dw .rt-slide.on{animation:none!important}.dw .rt-slide.off{animation:none!important}}
