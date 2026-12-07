@@ -3,6 +3,8 @@ import { Star, ChevronLeft, ChevronRight, Pause, Play, ExternalLink } from 'luci
 import { TRUSTPILOT, TRUSTPILOT_REVIEWS, TRUSTPILOT_TRUSTBOX_CODE } from './trustpilot';
 
 const reviews = TRUSTPILOT_REVIEWS.filter((r) => r.text.trim() !== '');
+// Dates are links only when every shown review has a reviewer URL, so the cards stay consistent.
+const linkDates = reviews.every((r) => r.url);
 const TRUSTBOX_SCRIPT = 'https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js';
 
 type TrustpilotWindow = Window & { Trustpilot?: { loadFromElement: (el: Element, force?: boolean) => void } };
@@ -231,7 +233,7 @@ export default function Testimonials() {
                             </span>
                             <span>
                               <span className="rt-name block font-semibold">{r.name}</span>
-                              {r.url ? (
+                              {linkDates ? (
                                 <a className="rt-date block font-light text-sm underline pointer-events-auto" href={r.url} tabIndex={i === active ? 0 : -1} {...newTab}>
                                   {r.date}
                                 </a>
@@ -240,7 +242,6 @@ export default function Testimonials() {
                               )}
                             </span>
                             </span>
-                            <span className="rt-badge font-semibold text-xs">Treatment</span>
                           </figcaption>
                         </figure>
                       ))}

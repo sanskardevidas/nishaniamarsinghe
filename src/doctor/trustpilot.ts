@@ -19,7 +19,7 @@ export interface Review {
   rating: number;
   title?: string;
   text: string;
-  /** Exact URL of the reviewer's Trustpilot page. The date links to it only when supplied. */
+  /** Exact URL of the reviewer's Trustpilot page. Dates become links once every review has one. */
   url?: string;
 }
 

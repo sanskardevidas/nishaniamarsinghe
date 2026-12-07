@@ -321,7 +321,6 @@ html[data-font-size="xl"]{font-size:125%}
 .dw .rt-card[data-selected="true"],.dw .rt-card[data-suppress="false"]:has(:focus-visible){--bg:#3a8d8c;--fg:#000;--quote:#242c40;--ring:#000}
 @media (hover:hover){.dw .rt-card[data-suppress="false"]:hover{--bg:#3a8d8c;--fg:#000;--quote:#242c40;--ring:#000}}
 .dw .rt-quote{display:block;width:56px;height:47px;flex:none;color:var(--quote);transition:color 250ms ease}
-.dw .rt-badge{background:#e07856;color:#242c40;padding:6px 14px;border-radius:9999px;white-space:nowrap}
 .dw .rt-star{color:#dda731}
 .dw .rt-title,.dw .rt-text,.dw .rt-name,.dw .rt-date{color:var(--fg);transition:color 250ms ease}
 .dw .rt-text{white-space:pre-line;overflow-wrap:break-word}
